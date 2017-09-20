@@ -18,5 +18,9 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 
 Abaixo segue a relação de todos os artefatos e os resultados da auditoria para cada um deles:
 
+<!-- tabela com atividades -->
 
-
+<table border="1">
+   <tr><td>Linha 1, Coluna 1</td> <td> Linha 1, Coluna 2 </td> </tr>
+   <tr><td>Linha 2, Coluna 1</td> <td> Linha 2, Coluna 2 </td> </tr>
+</table>
