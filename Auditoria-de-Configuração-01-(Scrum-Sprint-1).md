@@ -21,6 +21,17 @@ Abaixo segue a relação de todos os artefatos e os resultados da auditoria para
 <!-- tabela com atividades -->
 
 <table border="1">
-   <tr><td>Linha 1, Coluna 1</td> <td> Linha 1, Coluna 2 </td> </tr>
-   <tr><td>Linha 2, Coluna 1</td> <td> Linha 2, Coluna 2 </td> </tr>
+
+   <tr>
+        <td>  <strong> Artefato </strong> </td>
+        <td> <strong> Resultado  </strong> </td>
+        <td> <strong> Localização  </strong> </td> 
+   </tr>
+
+   <tr>
+        <td> Código fonte Android </td>
+        <td> Presente </td>
+        <td> Diretório <a href="_link_">PIM</a> </td> 
+   </tr>
+
 </table>
