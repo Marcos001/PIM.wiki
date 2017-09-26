@@ -6,7 +6,7 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 
 ***
 
-## Listas Sprints Backlog
+## Listas Sprints
 
 
 <!-- tabela com atividades -->
@@ -22,12 +22,13 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
         <td> <strong> Notas  </strong> </td> 
    </tr>
 
+   <!-- ------------------------------------------------------------------------------------------------- -->
    <!-- Primeira Sprint -->
    <tr>
         <td>  1  </td>
         <td> Implementar Views  </td>
         <td>  50   </td> 
-        <td> 12  </td> 
+        <td> 8  </td> 
         <td> Serão implementadas as views  </td> 
         <td>  definir as classes que representem as funcionalidades  </td>  
    </tr>
@@ -35,11 +36,11 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
    <!-- 2 Sprint -->
    <tr>
         <td>  2  </td>
-        <td> Implementar Views  </td>
-        <td>  50   </td> 
+        <td> Blindar a Comunicação  </td>
+        <td>  100   </td> 
         <td> 12  </td> 
-        <td> Serão implementadas as views  </td> 
-        <td>  definir as classes que representem as funcionalidades  </td>  
+        <td> Definir quais tipos de filas de Mensagem do Midleware serão mais apropriadas para tipos de dados, como imagens e textos    </td> 
+        <td>  Routing / Topics / RPC  </td>  
    </tr>
 
    <!-- 3 Sprint -->
