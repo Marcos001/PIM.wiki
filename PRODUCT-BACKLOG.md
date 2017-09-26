@@ -29,7 +29,7 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
         <td>  50   </td> 
         <td> 12  </td> 
         <td> Serão implementadas as views  </td> 
-        <td>  Notas  </td>  
+        <td>  definir as classes que representem as funcionalidades  </td>  
    </tr>
 
 </table>
