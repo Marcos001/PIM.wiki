@@ -22,10 +22,14 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
         <td> <strong> Notas  </strong> </td> 
    </tr>
 
+   <!-- Primeira Sprint -->
    <tr>
-        <td> Código fonte Android </td>
-        <td> Presente </td>
-        <td> Diretório <a href="_link_">PIM</a> </td> 
+        <td>  1  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  Notas  </td>  
    </tr>
 
 </table>
