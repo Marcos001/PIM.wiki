@@ -6,7 +6,7 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 
 ***
 
-## Tabela das Atividades a serem desenvolvidas no Product Backlog
+## Listas de Atividades
 
 
 <!-- tabela com atividades -->
@@ -14,9 +14,12 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 <table border="1">
 
    <tr>
-        <td>  <strong> Artefato </strong> </td>
-        <td> <strong> Resultado  </strong> </td>
-        <td> <strong> Localização  </strong> </td> 
+        <td>  <strong> ID </strong> </td>
+        <td> <strong> Nome  </strong> </td>
+        <td> <strong> Importância  </strong> </td> 
+        <td> <strong> Estimativa  </strong> </td> 
+        <td> <strong> Demostrar  </strong> </td> 
+        <td> <strong> Notas  </strong> </td> 
    </tr>
 
    <tr>
