@@ -1,12 +1,4 @@
-## Índice Analítico
-
-* Introdução
-* Resultados da Auditoria
-* Comentários Adicionais
-
-
-***
-## Introdução
+## Visão Geral
 
 O projeto PIM é um projeto gerenciado na metodologia Scrum que esteve sendo desenvolvido sob a plataforma de desenvolvimento GitHub com o sistema de controle de versão Git.
 
@@ -14,9 +6,8 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 
 ***
 
-## Resultados da Auditoria (14/09/2017)
+## Tabela das Atividades a serem desenvolvidas no Product Backlog
 
-Abaixo segue a relação de todos os artefatos e os resultados da auditoria para cada um deles:
 
 <!-- tabela com atividades -->
 
