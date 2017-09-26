@@ -6,7 +6,7 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
 
 ***
 
-## Listas de Atividades
+## Listas Sprints Backlog
 
 
 <!-- tabela com atividades -->
@@ -25,6 +25,106 @@ A Auditoria de Configuração 01 tem como objetivo verificar a presença de todo
    <!-- Primeira Sprint -->
    <tr>
         <td>  1  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 2 Sprint -->
+   <tr>
+        <td>  2  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 3 Sprint -->
+   <tr>
+        <td>  3  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 4 Sprint -->
+   <tr>
+        <td>  4  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+
+   <tr>
+        <td>  5  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 6 Sprint -->
+   <tr>
+        <td>  6  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!--7 Sprint -->
+   <tr>
+        <td> 7  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 8 Sprint -->
+   <tr>
+        <td>  8  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 9 Sprint -->
+   <tr>
+        <td>  9  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 10 Sprint -->
+   <tr>
+        <td> 10  </td>
+        <td> Implementar Views  </td>
+        <td>  50   </td> 
+        <td> 12  </td> 
+        <td> Serão implementadas as views  </td> 
+        <td>  definir as classes que representem as funcionalidades  </td>  
+   </tr>
+
+   <!-- 11 Sprint -->
+   <tr>
+        <td>  11  </td>
         <td> Implementar Views  </td>
         <td>  50   </td> 
         <td> 12  </td> 
